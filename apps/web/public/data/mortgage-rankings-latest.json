@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:01:04.981Z",
+  "generated_at": "2026-12-01T14:01:00.163Z",
   "mortgageScenarios": {
     "best_uvr_vis_hipotecario": [
       {
@@ -23,6 +23,18 @@
         "entries": [
           {
             "offer_id": "c42a827c7af8433c"
+          }
+        ]
+      },
+      {
+        "position": 3,
+        "metric": {
+          "kind": "UVR_SPREAD_EA",
+          "value": 10.6
+        },
+        "entries": [
+          {
+            "offer_id": "a753ce9b8a688079"
           }
         ]
       }
@@ -87,6 +99,18 @@
         "entries": [
           {
             "offer_id": "8c7b2b7562bfb64b"
+          }
+        ]
+      },
+      {
+        "position": 3,
+        "metric": {
+          "kind": "EA_PERCENT",
+          "value": 16.7
+        },
+        "entries": [
+          {
+            "offer_id": "1d0fc8c1cbefeccb"
           }
         ]
       }
