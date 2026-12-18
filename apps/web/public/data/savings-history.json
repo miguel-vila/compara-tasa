@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:03:01.725Z",
+  "generated_at": "2026-12-18T14:02:21.841Z",
   "points": [
     {
       "date": "2026-01-21",
@@ -1570,6 +1570,17 @@
     },
     {
       "date": "2026-12-17",
+      "bank_id": "nu",
+      "bank_name": "Nu Colombia",
+      "account_type": "high_yield",
+      "account_name": "Cajitas",
+      "min_amount_cop": 1,
+      "rate": {
+        "ea_percent": 9.35
+      }
+    },
+    {
+      "date": "2026-12-18",
       "bank_id": "nu",
       "bank_name": "Nu Colombia",
       "account_type": "high_yield",
