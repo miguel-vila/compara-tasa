@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:02:16.687Z",
+  "generated_at": "2026-12-31T14:02:16.686Z",
   "scenarios": {
     "best_rate_under_10m": [
       {
@@ -149,6 +149,9 @@
           "value": 10.5
         },
         "entries": [
+          {
+            "offer_id": "71eb3f07b4fdd966"
+          },
           {
             "offer_id": "a74c471cac26e598"
           }

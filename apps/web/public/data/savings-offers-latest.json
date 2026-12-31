@@ -1,6 +1,503 @@
 {
-  "generated_at": "2026-12-30T14:02:16.681Z",
+  "generated_at": "2026-12-31T14:02:16.679Z",
   "offers": [
+    {
+      "id": "d09a3b303633a5be",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 0.5
+      },
+      "min_amount_cop": 1,
+      "max_amount_cop": 499999,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 0.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "cec3758d7e6b862d",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 3.25
+      },
+      "min_amount_cop": 500000,
+      "max_amount_cop": 5000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 3.25% E.A."
+        }
+      }
+    },
+    {
+      "id": "e84121c3969517b9",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 5.75
+      },
+      "min_amount_cop": 5000001,
+      "max_amount_cop": 20000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 5.75% E.A."
+        }
+      }
+    },
+    {
+      "id": "175f8438675882ec",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 8.05
+      },
+      "min_amount_cop": 20000001,
+      "max_amount_cop": 50000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 8.05% E.A."
+        }
+      }
+    },
+    {
+      "id": "b950a006adb952aa",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 9.25
+      },
+      "min_amount_cop": 50000001,
+      "max_amount_cop": 100000001,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 9.25% E.A."
+        }
+      }
+    },
+    {
+      "id": "9f8e6b2003e31352",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 10.25
+      },
+      "min_amount_cop": 100000001,
+      "max_amount_cop": 250000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 10.25% E.A."
+        }
+      }
+    },
+    {
+      "id": "16c924911d527ad9",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 10.35
+      },
+      "min_amount_cop": 250000001,
+      "max_amount_cop": 500000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 10.35% E.A."
+        }
+      }
+    },
+    {
+      "id": "71eb3f07b4fdd966",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Bolsillos con Rentabilidad (Cuenta Premium)",
+      "rate": {
+        "ea_percent": 10.5
+      },
+      "min_amount_cop": 500000002,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_bolsillos_con_rentabilidad_cuenta_premium",
+          "excerpt": "Bolsillos con Rentabilidad (Cuenta Premium): 10.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "d9c741279c314cfc",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 0.5
+      },
+      "min_amount_cop": 0,
+      "max_amount_cop": 5000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 0.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "d1f22b9f84475d46",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 3
+      },
+      "min_amount_cop": 5000001,
+      "max_amount_cop": 20000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 3% E.A."
+        }
+      }
+    },
+    {
+      "id": "dd6cada619f7b7c8",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 5.3
+      },
+      "min_amount_cop": 20000001,
+      "max_amount_cop": 50000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 5.3% E.A."
+        }
+      }
+    },
+    {
+      "id": "7ba6fbd994620555",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 6.5
+      },
+      "min_amount_cop": 50000001,
+      "max_amount_cop": 100000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 6.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "e5c7206fa9686258",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 7.5
+      },
+      "min_amount_cop": 100000001,
+      "max_amount_cop": 250000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 7.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "e9fbb0355768083b",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 8.5
+      },
+      "min_amount_cop": 250000001,
+      "max_amount_cop": 500000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 8.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "585b62e63fa456bf",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "high_yield",
+      "account_name": "Cuenta Premium",
+      "rate": {
+        "ea_percent": 9
+      },
+      "min_amount_cop": 500000001,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_cuenta_premium",
+          "excerpt": "Cuenta Premium: 9% E.A."
+        }
+      }
+    },
+    {
+      "id": "e3e3ec6b12b1a1c3",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "standard",
+      "account_name": "RentaVillas",
+      "rate": {
+        "ea_percent": 0.5
+      },
+      "min_amount_cop": 0,
+      "max_amount_cop": 5000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_rentavillas",
+          "excerpt": "RentaVillas: 0.5% E.A."
+        }
+      }
+    },
+    {
+      "id": "ae6d77bfe2ce6f97",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "standard",
+      "account_name": "RentaVillas",
+      "rate": {
+        "ea_percent": 0.75
+      },
+      "min_amount_cop": 5000001,
+      "max_amount_cop": 20000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_rentavillas",
+          "excerpt": "RentaVillas: 0.75% E.A."
+        }
+      }
+    },
+    {
+      "id": "53f3b17559f06f40",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "standard",
+      "account_name": "RentaVillas",
+      "rate": {
+        "ea_percent": 1
+      },
+      "min_amount_cop": 20000001,
+      "max_amount_cop": 50000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_rentavillas",
+          "excerpt": "RentaVillas: 1% E.A."
+        }
+      }
+    },
+    {
+      "id": "9552905554f3124f",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "standard",
+      "account_name": "RentaVillas",
+      "rate": {
+        "ea_percent": 1.25
+      },
+      "min_amount_cop": 50000001,
+      "max_amount_cop": 100000000,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_rentavillas",
+          "excerpt": "RentaVillas: 1.25% E.A."
+        }
+      }
+    },
+    {
+      "id": "48c5b957d9268d24",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "account_type": "standard",
+      "account_name": "RentaVillas",
+      "rate": {
+        "ea_percent": 1.5
+      },
+      "min_amount_cop": 100000001,
+      "source": {
+        "kind": "scrapped",
+        "url": "https://www.avvillas.com.co/documents/2920580/43165594/TASAS+AHORROS+Y+BOLSILLOS+CON+RENTABILIDAD+INTRANET+(1).pdf/eef5b4a3-dc4b-1f27-ea9d-db3a989ea862",
+        "source_type": "PDF",
+        "document_label": "Tasas Cuentas de Ahorro y Bolsillos",
+        "retrieved_at": "2026-12-31T14:01:31.570Z",
+        "extracted_text_fingerprint": "be4a5ddc409f1f5961dedba85dfe2da3a7fe30306891a73803be9a8d998e174c",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "avvillas_rentavillas",
+          "excerpt": "RentaVillas: 1.5% E.A."
+        }
+      }
+    },
     {
       "id": "18f3ee00d86370aa",
       "bank_id": "bancamia",
@@ -17,7 +514,7 @@
         "url": "https://www.bancamia.com.co/wp-content/uploads/2025/01/TASAS-Y-TARIFAS-AHORRO-DEL-17-DE-ENERO-AL-2-DE-FEBRERO-2025.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifas de Ahorro",
-        "retrieved_at": "2026-12-30T14:01:34.882Z",
+        "retrieved_at": "2026-12-31T14:01:33.333Z",
         "extracted_text_fingerprint": "a97a95a0012a9b3d0408becef66bf679dc7bb8bdda7b8c73e495800fa1e492d6",
         "extraction": {
           "method": "REGEX",
@@ -42,7 +539,7 @@
         "url": "https://www.bancamia.com.co/wp-content/uploads/2025/01/TASAS-Y-TARIFAS-AHORRO-DEL-17-DE-ENERO-AL-2-DE-FEBRERO-2025.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifas de Ahorro",
-        "retrieved_at": "2026-12-30T14:01:34.882Z",
+        "retrieved_at": "2026-12-31T14:01:33.333Z",
         "extracted_text_fingerprint": "a97a95a0012a9b3d0408becef66bf679dc7bb8bdda7b8c73e495800fa1e492d6",
         "extraction": {
           "method": "REGEX",
@@ -67,7 +564,7 @@
         "url": "https://www.bancamia.com.co/wp-content/uploads/2025/01/TASAS-Y-TARIFAS-AHORRO-DEL-17-DE-ENERO-AL-2-DE-FEBRERO-2025.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifas de Ahorro",
-        "retrieved_at": "2026-12-30T14:01:34.882Z",
+        "retrieved_at": "2026-12-31T14:01:33.333Z",
         "extracted_text_fingerprint": "a97a95a0012a9b3d0408becef66bf679dc7bb8bdda7b8c73e495800fa1e492d6",
         "extraction": {
           "method": "REGEX",
@@ -92,7 +589,7 @@
         "url": "https://www.bancamia.com.co/wp-content/uploads/2025/01/TASAS-Y-TARIFAS-AHORRO-DEL-17-DE-ENERO-AL-2-DE-FEBRERO-2025.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifas de Ahorro",
-        "retrieved_at": "2026-12-30T14:01:34.882Z",
+        "retrieved_at": "2026-12-31T14:01:33.333Z",
         "extracted_text_fingerprint": "a97a95a0012a9b3d0408becef66bf679dc7bb8bdda7b8c73e495800fa1e492d6",
         "extraction": {
           "method": "REGEX",
@@ -117,7 +614,7 @@
         "url": "https://www.bancamia.com.co/wp-content/uploads/2025/01/TASAS-Y-TARIFAS-AHORRO-DEL-17-DE-ENERO-AL-2-DE-FEBRERO-2025.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifas de Ahorro",
-        "retrieved_at": "2026-12-30T14:01:34.882Z",
+        "retrieved_at": "2026-12-31T14:01:33.333Z",
         "extracted_text_fingerprint": "a97a95a0012a9b3d0408becef66bf679dc7bb8bdda7b8c73e495800fa1e492d6",
         "extraction": {
           "method": "REGEX",
@@ -141,7 +638,7 @@
         "url": "https://www.bancamia.com.co/wp-content/uploads/2025/01/TASAS-Y-TARIFAS-AHORRO-DEL-17-DE-ENERO-AL-2-DE-FEBRERO-2025.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifas de Ahorro",
-        "retrieved_at": "2026-12-30T14:01:34.882Z",
+        "retrieved_at": "2026-12-31T14:01:33.333Z",
         "extracted_text_fingerprint": "a97a95a0012a9b3d0408becef66bf679dc7bb8bdda7b8c73e495800fa1e492d6",
         "extraction": {
           "method": "REGEX",
@@ -165,7 +662,7 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/cuentas-bancarias/Tasas-Cuenta-Alcancia.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Cuenta Alcancía",
-        "retrieved_at": "2026-12-30T14:01:43.067Z",
+        "retrieved_at": "2026-12-31T14:01:42.594Z",
         "extracted_text_fingerprint": "7d6b5f39a7a9d0ec3bdbe58e167a7766399dc19700574e3cecaedab82038198d",
         "extraction": {
           "method": "REGEX",
@@ -190,7 +687,7 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/cuentas-bancarias/Tasas-Cuenta-Alcancia.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Cuenta Alcancía",
-        "retrieved_at": "2026-12-30T14:01:43.067Z",
+        "retrieved_at": "2026-12-31T14:01:42.594Z",
         "extracted_text_fingerprint": "7d6b5f39a7a9d0ec3bdbe58e167a7766399dc19700574e3cecaedab82038198d",
         "extraction": {
           "method": "REGEX",
@@ -214,7 +711,7 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/cuentas-bancarias/Tasas-Cuenta-Alcancia.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Cuenta Alcancía",
-        "retrieved_at": "2026-12-30T14:01:43.067Z",
+        "retrieved_at": "2026-12-31T14:01:42.594Z",
         "extracted_text_fingerprint": "7d6b5f39a7a9d0ec3bdbe58e167a7766399dc19700574e3cecaedab82038198d",
         "extraction": {
           "method": "REGEX",
@@ -235,11 +732,11 @@
       "min_amount_cop": 1,
       "source": {
         "kind": "scrapped",
-        "url": "https://www.pibank.co/uploads/2026/12/Diciembre_-2026.pdf",
+        "url": "https://www.pibank.co/uploads/2027/01/Enero_-2027.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y Tarifario",
-        "retrieved_at": "2026-12-30T14:02:16.117Z",
-        "extracted_text_fingerprint": "97b14c0f7a3be48139b86828444e0fc3fb74da97674d0a33d2fdab4a0f86eeb7",
+        "retrieved_at": "2026-12-31T14:02:16.160Z",
+        "extracted_text_fingerprint": "8c8955a43c026fdd1876ffaea5a087be68f0b04b0fb9efe694a9e3403905917d",
         "extraction": {
           "method": "REGEX",
           "locator": "pibank_cuenta_pibank",
@@ -259,7 +756,7 @@
       "min_amount_cop": 1,
       "source": {
         "kind": "manual",
-        "retrieved_at": "2026-12-30T14:02:16.680Z",
+        "retrieved_at": "2026-12-31T14:02:16.678Z",
         "observed_date": "2026-02-02",
         "reporter_note": "Checked in Nu app - Cajitas feature",
         "reference_url": "https://nu.com.co/"
@@ -277,7 +774,7 @@
       "min_amount_cop": 1,
       "source": {
         "kind": "manual",
-        "retrieved_at": "2026-12-30T14:02:16.680Z",
+        "retrieved_at": "2026-12-31T14:02:16.678Z",
         "observed_date": "2026-04-25",
         "reporter_note": "Checked in Nu app - Cajitas feature",
         "reference_url": "https://nu.com.co/"
@@ -295,7 +792,7 @@
       "min_amount_cop": 1,
       "source": {
         "kind": "manual",
-        "retrieved_at": "2026-12-30T14:02:16.680Z",
+        "retrieved_at": "2026-12-31T14:02:16.678Z",
         "observed_date": "2026-08-04",
         "reporter_note": "Checked in Nu app - Cajitas feature",
         "reference_url": "https://nu.com.co/"
@@ -313,7 +810,7 @@
       "min_amount_cop": 1,
       "source": {
         "kind": "manual",
-        "retrieved_at": "2026-12-30T14:02:16.680Z",
+        "retrieved_at": "2026-12-31T14:02:16.678Z",
         "observed_date": "2026-10-06",
         "reporter_note": "Checked in Nu app - Cajitas feature",
         "reference_url": "https://nu.com.co/"
