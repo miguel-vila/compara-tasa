@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:01:26.311Z",
+  "generated_at": "2026-12-31T14:01:24.500Z",
   "offers": [
     {
       "id": "1ecfc7c0f99e8fb5",
@@ -26,8 +26,8 @@
         "url": "https://www.bancolombia.com/personas/creditos/vivienda/credito-hipotecario-para-comprar-vivienda",
         "source_type": "HTML",
         "document_label": "Crédito hipotecario para comprar vivienda",
-        "retrieved_at": "2026-12-30T14:00:06.061Z",
-        "extracted_text_fingerprint": "50248227f41097deb229f1d1089ab9cdcccd492365f4daa7919a68d64361f586",
+        "retrieved_at": "2026-12-31T14:00:09.499Z",
+        "extracted_text_fingerprint": "544c7faf259f8c374e7eddaa7f4c83db6f8056d2efe29e273f5a51c2d09facc3",
         "extraction": {
           "method": "CSS_SELECTOR",
           "locator": "#detalles-tasas-tarifas h3:contains(\"UVR\") + table",
@@ -60,8 +60,8 @@
         "url": "https://www.bancolombia.com/personas/creditos/vivienda/credito-hipotecario-para-comprar-vivienda",
         "source_type": "HTML",
         "document_label": "Crédito hipotecario para comprar vivienda",
-        "retrieved_at": "2026-12-30T14:00:06.061Z",
-        "extracted_text_fingerprint": "50248227f41097deb229f1d1089ab9cdcccd492365f4daa7919a68d64361f586",
+        "retrieved_at": "2026-12-31T14:00:09.499Z",
+        "extracted_text_fingerprint": "544c7faf259f8c374e7eddaa7f4c83db6f8056d2efe29e273f5a51c2d09facc3",
         "extraction": {
           "method": "CSS_SELECTOR",
           "locator": "#detalles-tasas-tarifas h3:contains(\"UVR\") + table",
@@ -94,8 +94,8 @@
         "url": "https://www.bancolombia.com/personas/creditos/vivienda/credito-hipotecario-para-comprar-vivienda",
         "source_type": "HTML",
         "document_label": "Crédito hipotecario para comprar vivienda",
-        "retrieved_at": "2026-12-30T14:00:06.061Z",
-        "extracted_text_fingerprint": "50248227f41097deb229f1d1089ab9cdcccd492365f4daa7919a68d64361f586",
+        "retrieved_at": "2026-12-31T14:00:09.499Z",
+        "extracted_text_fingerprint": "544c7faf259f8c374e7eddaa7f4c83db6f8056d2efe29e273f5a51c2d09facc3",
         "extraction": {
           "method": "CSS_SELECTOR",
           "locator": "#detalles-tasas-tarifas h3:contains(\"COP\") + table",
@@ -128,8 +128,8 @@
         "url": "https://www.bancolombia.com/personas/creditos/vivienda/credito-hipotecario-para-comprar-vivienda",
         "source_type": "HTML",
         "document_label": "Crédito hipotecario para comprar vivienda",
-        "retrieved_at": "2026-12-30T14:00:06.061Z",
-        "extracted_text_fingerprint": "50248227f41097deb229f1d1089ab9cdcccd492365f4daa7919a68d64361f586",
+        "retrieved_at": "2026-12-31T14:00:09.499Z",
+        "extracted_text_fingerprint": "544c7faf259f8c374e7eddaa7f4c83db6f8056d2efe29e273f5a51c2d09facc3",
         "extraction": {
           "method": "CSS_SELECTOR",
           "locator": "#detalles-tasas-tarifas h3:contains(\"COP\") + table",
@@ -155,7 +155,7 @@
         "url": "https://cdn.aglty.io/scotiabank-colombia/scotiabank-colpatria/pdf/tasas-y-tarifas/Tasas-y-productos-credito.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y productos de crédito",
-        "retrieved_at": "2026-12-30T14:00:14.096Z",
+        "retrieved_at": "2026-12-31T14:00:17.347Z",
         "extracted_text_fingerprint": "f76a9f03f7efe542bb10784bdee28d0608136d1b3eb1ac79882d2d03b8aade3e",
         "extraction": {
           "method": "REGEX",
@@ -182,7 +182,7 @@
         "url": "https://cdn.aglty.io/scotiabank-colombia/scotiabank-colpatria/pdf/tasas-y-tarifas/Tasas-y-productos-credito.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y productos de crédito",
-        "retrieved_at": "2026-12-30T14:00:14.096Z",
+        "retrieved_at": "2026-12-31T14:00:17.347Z",
         "extracted_text_fingerprint": "f76a9f03f7efe542bb10784bdee28d0608136d1b3eb1ac79882d2d03b8aade3e",
         "extraction": {
           "method": "REGEX",
@@ -209,7 +209,7 @@
         "url": "https://cdn.aglty.io/scotiabank-colombia/scotiabank-colpatria/pdf/tasas-y-tarifas/Tasas-y-productos-credito.pdf",
         "source_type": "PDF",
         "document_label": "Tasas y productos de crédito",
-        "retrieved_at": "2026-12-30T14:00:14.096Z",
+        "retrieved_at": "2026-12-31T14:00:17.347Z",
         "extracted_text_fingerprint": "f76a9f03f7efe542bb10784bdee28d0608136d1b3eb1ac79882d2d03b8aade3e",
         "extraction": {
           "method": "REGEX",
@@ -238,7 +238,7 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/credito-vivienda/Tasas-Credito-Vivienda.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Crédito de Vivienda",
-        "retrieved_at": "2026-12-30T14:00:14.589Z",
+        "retrieved_at": "2026-12-31T14:00:17.855Z",
         "extracted_text_fingerprint": "d90bb00e48f5e2e0dbbc0e3ca9c7da6ccb49274b48c7386ac2d523fb1293ff47",
         "extraction": {
           "method": "REGEX",
@@ -267,7 +267,7 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/credito-vivienda/Tasas-Credito-Vivienda.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Crédito de Vivienda",
-        "retrieved_at": "2026-12-30T14:00:14.589Z",
+        "retrieved_at": "2026-12-31T14:00:17.855Z",
         "extracted_text_fingerprint": "d90bb00e48f5e2e0dbbc0e3ca9c7da6ccb49274b48c7386ac2d523fb1293ff47",
         "extraction": {
           "method": "REGEX",
@@ -296,7 +296,7 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/credito-vivienda/Tasas-Credito-Vivienda.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Crédito de Vivienda",
-        "retrieved_at": "2026-12-30T14:00:14.589Z",
+        "retrieved_at": "2026-12-31T14:00:17.855Z",
         "extracted_text_fingerprint": "d90bb00e48f5e2e0dbbc0e3ca9c7da6ccb49274b48c7386ac2d523fb1293ff47",
         "extraction": {
           "method": "REGEX",
@@ -325,12 +325,145 @@
         "url": "https://www.bancocajasocial.com/content/dam/bcs/documentos/informacion-corporativa/tasas-precios-y-comisiones/credito-vivienda/Tasas-Credito-Vivienda.pdf",
         "source_type": "PDF",
         "document_label": "Tasas Crédito de Vivienda",
-        "retrieved_at": "2026-12-30T14:00:14.589Z",
+        "retrieved_at": "2026-12-31T14:00:17.855Z",
         "extracted_text_fingerprint": "d90bb00e48f5e2e0dbbc0e3ca9c7da6ccb49274b48c7386ac2d523fb1293ff47",
         "extraction": {
           "method": "REGEX",
           "locator": "caja_social_no_vis_uvr",
           "excerpt": "NO VIS - UVR"
+        }
+      }
+    },
+    {
+      "id": "c42a827c7af8433c",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "product_type": "hipotecario",
+      "currency_index": "UVR",
+      "segment": "VIS",
+      "channel": "UNSPECIFIED",
+      "rate": {
+        "kind": "UVR_SPREAD",
+        "spread_ea_from": 9.7,
+        "spread_ea_to": 10.55
+      },
+      "conditions": {},
+      "source": {
+        "url": "https://www.avvillas.com.co/documents/37648/10212085/Tasas+Activas+01+Diciembre+2026v1.pdf/8b91e78e-6f10-db41-71b4-5a240519f64f?t=1796659137873",
+        "source_type": "PDF",
+        "document_label": "Tasas de Colocación - Crédito Según Línea y Plazo",
+        "retrieved_at": "2026-12-31T14:00:18.172Z",
+        "extracted_text_fingerprint": "5122e5912a9a5260584463b2e9daa474fba9926e7fd5d5927b438933aaedb32f",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "Créditos Hipotecarios VIS UVR",
+          "excerpt": "Créditos Hipotecarios VIS UVR"
+        }
+      }
+    },
+    {
+      "id": "180af229f1530f6c",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "product_type": "hipotecario",
+      "currency_index": "UVR",
+      "segment": "NO_VIS",
+      "channel": "UNSPECIFIED",
+      "rate": {
+        "kind": "UVR_SPREAD",
+        "spread_ea_from": 9.55,
+        "spread_ea_to": 9.95
+      },
+      "conditions": {},
+      "source": {
+        "url": "https://www.avvillas.com.co/documents/37648/10212085/Tasas+Activas+01+Diciembre+2026v1.pdf/8b91e78e-6f10-db41-71b4-5a240519f64f?t=1796659137873",
+        "source_type": "PDF",
+        "document_label": "Tasas de Colocación - Crédito Según Línea y Plazo",
+        "retrieved_at": "2026-12-31T14:00:18.172Z",
+        "extracted_text_fingerprint": "5122e5912a9a5260584463b2e9daa474fba9926e7fd5d5927b438933aaedb32f",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "Créditos Hipotecarios NO VIS UVR",
+          "excerpt": "Créditos Hipotecarios NO VIS UVR"
+        }
+      }
+    },
+    {
+      "id": "79704bc190d59c9f",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "product_type": "hipotecario",
+      "currency_index": "COP",
+      "segment": "NO_VIS",
+      "channel": "UNSPECIFIED",
+      "rate": {
+        "kind": "COP_FIXED",
+        "ea_percent_from": 14.5,
+        "ea_percent_to": 14.5
+      },
+      "conditions": {},
+      "source": {
+        "url": "https://www.avvillas.com.co/documents/37648/10212085/Tasas+Activas+01+Diciembre+2026v1.pdf/8b91e78e-6f10-db41-71b4-5a240519f64f?t=1796659137873",
+        "source_type": "PDF",
+        "document_label": "Tasas de Colocación - Crédito Según Línea y Plazo",
+        "retrieved_at": "2026-12-31T14:00:18.172Z",
+        "extracted_text_fingerprint": "5122e5912a9a5260584463b2e9daa474fba9926e7fd5d5927b438933aaedb32f",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "Créditos Hipotecarios NO VIS COP",
+          "excerpt": "Créditos Hipotecarios NO VIS COP"
+        }
+      }
+    },
+    {
+      "id": "a11267506ef8dc82",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "product_type": "leasing",
+      "currency_index": "UVR",
+      "segment": "UNKNOWN",
+      "channel": "UNSPECIFIED",
+      "rate": {
+        "kind": "UVR_SPREAD",
+        "spread_ea_from": 9.3
+      },
+      "conditions": {},
+      "source": {
+        "url": "https://www.avvillas.com.co/documents/37648/10212085/Tasas+Activas+01+Diciembre+2026v1.pdf/8b91e78e-6f10-db41-71b4-5a240519f64f?t=1796659137873",
+        "source_type": "PDF",
+        "document_label": "Tasas de Colocación - Crédito Según Línea y Plazo",
+        "retrieved_at": "2026-12-31T14:00:18.172Z",
+        "extracted_text_fingerprint": "5122e5912a9a5260584463b2e9daa474fba9926e7fd5d5927b438933aaedb32f",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "Leasing Habitacional UVR",
+          "excerpt": "Leasing Habitacional UVR"
+        }
+      }
+    },
+    {
+      "id": "f593e04de7f0cd95",
+      "bank_id": "avvillas",
+      "bank_name": "Banco AV Villas",
+      "product_type": "hipotecario",
+      "currency_index": "COP",
+      "segment": "VIS",
+      "channel": "DIGITAL",
+      "rate": {
+        "kind": "COP_FIXED",
+        "ea_percent_from": 13.4
+      },
+      "conditions": {},
+      "source": {
+        "url": "https://www.avvillas.com.co/documents/37648/10212085/Tasas+Activas+01+Diciembre+2026v1.pdf/8b91e78e-6f10-db41-71b4-5a240519f64f?t=1796659137873",
+        "source_type": "PDF",
+        "document_label": "Tasas de Colocación - Crédito Según Línea y Plazo",
+        "retrieved_at": "2026-12-31T14:00:18.172Z",
+        "extracted_text_fingerprint": "5122e5912a9a5260584463b2e9daa474fba9926e7fd5d5927b438933aaedb32f",
+        "extraction": {
+          "method": "REGEX",
+          "locator": "Créditos Hipotecarios-Digital VIS COP",
+          "excerpt": "Créditos Hipotecarios-Digital VIS COP"
         }
       }
     },
@@ -352,7 +485,7 @@
         "url": "https://banco.itau.co/web/personas/informacion-de-interes/tasas-y-tarifas",
         "source_type": "PDF",
         "document_label": "Tasas vigentes persona natural",
-        "retrieved_at": "2026-12-30T14:00:15.050Z",
+        "retrieved_at": "2026-12-31T14:00:19.034Z",
         "extracted_text_fingerprint": "57e75242a943df10f027d99900d333cfef00536caeb083448c5f45e551c51a3e",
         "extraction": {
           "method": "REGEX",
@@ -379,7 +512,7 @@
         "url": "https://banco.itau.co/web/personas/informacion-de-interes/tasas-y-tarifas",
         "source_type": "PDF",
         "document_label": "Tasas vigentes persona natural",
-        "retrieved_at": "2026-12-30T14:00:15.050Z",
+        "retrieved_at": "2026-12-31T14:00:19.034Z",
         "extracted_text_fingerprint": "57e75242a943df10f027d99900d333cfef00536caeb083448c5f45e551c51a3e",
         "extraction": {
           "method": "REGEX",
@@ -405,7 +538,7 @@
         "url": "https://www.bancodebogota.com/documents/d/guest/tasas-diciembre-2026",
         "source_type": "PDF",
         "document_label": "Tasas Banco de Bogotá - Vivienda",
-        "retrieved_at": "2026-12-30T14:00:23.339Z",
+        "retrieved_at": "2026-12-31T14:00:27.162Z",
         "extracted_text_fingerprint": "c4f741aff1a5a0ab0fe73b834c66e6332b3bb256ab31b261877f94f138708c98",
         "extraction": {
           "method": "REGEX",
@@ -431,7 +564,7 @@
         "url": "https://www.bancodebogota.com/documents/d/guest/tasas-diciembre-2026",
         "source_type": "PDF",
         "document_label": "Tasas Banco de Bogotá - Vivienda",
-        "retrieved_at": "2026-12-30T14:00:23.339Z",
+        "retrieved_at": "2026-12-31T14:00:27.162Z",
         "extracted_text_fingerprint": "c4f741aff1a5a0ab0fe73b834c66e6332b3bb256ab31b261877f94f138708c98",
         "extraction": {
           "method": "REGEX",
@@ -457,7 +590,7 @@
         "url": "https://www.bancodebogota.com/documents/d/guest/tasas-diciembre-2026",
         "source_type": "PDF",
         "document_label": "Tasas Banco de Bogotá - Vivienda",
-        "retrieved_at": "2026-12-30T14:00:23.339Z",
+        "retrieved_at": "2026-12-31T14:00:27.162Z",
         "extracted_text_fingerprint": "c4f741aff1a5a0ab0fe73b834c66e6332b3bb256ab31b261877f94f138708c98",
         "extraction": {
           "method": "REGEX",
@@ -483,7 +616,7 @@
         "url": "https://www.bancodebogota.com/documents/d/guest/tasas-diciembre-2026",
         "source_type": "PDF",
         "document_label": "Tasas Banco de Bogotá - Vivienda",
-        "retrieved_at": "2026-12-30T14:00:23.339Z",
+        "retrieved_at": "2026-12-31T14:00:27.162Z",
         "extracted_text_fingerprint": "c4f741aff1a5a0ab0fe73b834c66e6332b3bb256ab31b261877f94f138708c98",
         "extraction": {
           "method": "REGEX",
@@ -509,7 +642,7 @@
         "url": "https://www.bancodebogota.com/documents/d/guest/tasas-diciembre-2026",
         "source_type": "PDF",
         "document_label": "Tasas Banco de Bogotá - Vivienda",
-        "retrieved_at": "2026-12-30T14:00:23.339Z",
+        "retrieved_at": "2026-12-31T14:00:27.162Z",
         "extracted_text_fingerprint": "c4f741aff1a5a0ab0fe73b834c66e6332b3bb256ab31b261877f94f138708c98",
         "extraction": {
           "method": "REGEX",

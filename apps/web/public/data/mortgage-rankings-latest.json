@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:01:26.317Z",
+  "generated_at": "2026-12-31T14:01:24.506Z",
   "mortgageScenarios": {
     "best_uvr_vis_hipotecario": [
       {
@@ -16,6 +16,18 @@
       },
       {
         "position": 2,
+        "metric": {
+          "kind": "UVR_SPREAD_EA",
+          "value": 9.7
+        },
+        "entries": [
+          {
+            "offer_id": "c42a827c7af8433c"
+          }
+        ]
+      },
+      {
+        "position": 3,
         "metric": {
           "kind": "UVR_SPREAD_EA",
           "value": 10.6
@@ -56,11 +68,11 @@
         "position": 3,
         "metric": {
           "kind": "UVR_SPREAD_EA",
-          "value": 12.3
+          "value": 9.55
         },
         "entries": [
           {
-            "offer_id": "ffcc7134d3a379d5"
+            "offer_id": "180af229f1530f6c"
           }
         ]
       }
@@ -68,6 +80,18 @@
     "best_cop_vis_hipotecario": [
       {
         "position": 1,
+        "metric": {
+          "kind": "EA_PERCENT",
+          "value": 13.4
+        },
+        "entries": [
+          {
+            "offer_id": "f593e04de7f0cd95"
+          }
+        ]
+      },
+      {
+        "position": 2,
         "metric": {
           "kind": "EA_PERCENT",
           "value": 13.75
@@ -79,7 +103,7 @@
         ]
       },
       {
-        "position": 2,
+        "position": 3,
         "metric": {
           "kind": "EA_PERCENT",
           "value": 16.72
@@ -120,11 +144,11 @@
         "position": 3,
         "metric": {
           "kind": "EA_PERCENT",
-          "value": 18.42
+          "value": 14.5
         },
         "entries": [
           {
-            "offer_id": "ebadf1fbf304a90f"
+            "offer_id": "79704bc190d59c9f"
           }
         ]
       }
@@ -181,6 +205,20 @@
         "entries": [
           {
             "offer_id": "232ba1c9fb0ad35b"
+          }
+        ]
+      }
+    ],
+    "best_digital_cop_hipotecario": [
+      {
+        "position": 1,
+        "metric": {
+          "kind": "EA_PERCENT",
+          "value": 13.4
+        },
+        "entries": [
+          {
+            "offer_id": "f593e04de7f0cd95"
           }
         ]
       }
